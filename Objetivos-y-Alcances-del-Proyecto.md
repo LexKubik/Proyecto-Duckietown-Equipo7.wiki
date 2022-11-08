@@ -1,1 +1,1 @@
-[Objetivos y Alcances del Proyecto "Semáforos para Duckietown"](https://drive.google.com/file/d/1VketT9QQhuASMMrAtKfz5PpTRrMEDX32/view?usp=sharing)
+[Objetivos y Alcances del Proyecto "Semáforos para Duckietown" (pdf)](https://drive.google.com/file/d/1VketT9QQhuASMMrAtKfz5PpTRrMEDX32/view?usp=sharing)
