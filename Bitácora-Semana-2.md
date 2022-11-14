@@ -1,0 +1,4 @@
+En la Semana 2 del proyecto "Semáforos para Duckitown", hicimos el primer bosquejo del diseño del semáforo, y tomamos las medidas del espacio (imagen adjunta).
+
+Además, arreglamos la Capacitación 6 ([1](https://github.com/LexKubik/desafios_2022/blob/main/src/Cap6_Joy.py), [2](https://github.com/LexKubik/desafios_2022/blob/main/src/Cap6_Controller.py)), y basándonos en esto hicimos el [programa](https://github.com/LexKubik/desafios_2022/blob/main/src/proyecto1.py) de detención automática al detectar el color rojo. Falta definir los rangos del color a detectar y la distancia de detención, lo cual se hará mediante pruebas prácticas un vez construido el semáforo.
+![Screenshot_20221114-152721_Drive](https://user-images.githubusercontent.com/90801009/201740058-cb721003-11fd-4bd1-8faa-f8bfd0b8e1a9.jpg)
