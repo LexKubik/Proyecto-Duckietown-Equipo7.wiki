@@ -2,6 +2,8 @@ En la Semana 3 del proyecto "Semáforos para Duckitown", diseñamos, [programamo
 
 Además, diseñamos los semáforos en Cura y comenzamos la impresión.
 
+También creamos un clone de este repositorio para poder subir los programas del Duckiebot a github directamente desde el computador.
+
 Por otro lado, practicamos soldar para poder fabricar los semáforos.
 
 El único problema que tuvimos fue que no pudimos testear la detección de color del Duckiebot, debido a que la cámara no abría o no funcionaba. Después de varios intentos concluimos que era un problema del computador. En el futuro utilizaremos otro computador para evitar esto.
