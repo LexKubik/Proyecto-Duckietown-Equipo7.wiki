@@ -10,6 +10,6 @@ El único problema que tuvimos fue que no pudimos testear la detección de color
 
 ![arduinoSem3](https://user-images.githubusercontent.com/90801009/203196711-c013fb2e-cd98-4ddb-b02d-7d6829f9c973.jpg)
 
-https://user-images.githubusercontent.com/90801009/203196737-a0ab1918-e1a9-450b-bb1e-b183123f5001.mp4
+Video del circuito funcionando: https://user-images.githubusercontent.com/90801009/203196737-a0ab1918-e1a9-450b-bb1e-b183123f5001.mp4
 
 
