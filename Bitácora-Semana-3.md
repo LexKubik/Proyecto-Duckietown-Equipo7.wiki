@@ -1,0 +1,15 @@
+En la Semana 3 del proyecto "Semáforos para Duckitown", diseñamos, [programamos](https://github.com/LexKubik/Proyecto-Duckietown-Equipo7/blob/main/sketch_nov15a.ino) y construimos el circuito de los semáforos en Arduino (fotos adjuntas).
+
+Además, diseñamos los semáforos en Cura y comenzamos la impresión.
+
+Por otro lado, practicamos soldar para poder fabricar los semáforos.
+
+El único problema que tuvimos fue que no pudimos testear la detección de color del Duckiebot, debido a que la cámara no abría o no funcionaba. Después de varios intentos concluimos que era un problema del computador. En el futuro utilizaremos otro computador para evitar esto.
+
+![CircuitoSemaforo](https://user-images.githubusercontent.com/90801009/203196986-bcdcfdca-7f6b-43a6-88ef-042e915856d8.jpg)
+
+![arduinoSem3](https://user-images.githubusercontent.com/90801009/203196711-c013fb2e-cd98-4ddb-b02d-7d6829f9c973.jpg)
+
+https://user-images.githubusercontent.com/90801009/203196737-a0ab1918-e1a9-450b-bb1e-b183123f5001.mp4
+
+
