@@ -1,6 +1,7 @@
 En la Semana 3 del proyecto "Semáforos para Duckitown", diseñamos, [programamos](https://github.com/LexKubik/Proyecto-Duckietown-Equipo7/blob/main/sketch_nov15a.ino) y construimos el circuito de los semáforos en Arduino (fotos adjuntas). Conectamos cuatro LEDs verdes y cuatro LEDS rojas en paralelo (dos de cada color por cada semáforo). En un comienzo, ninguna de las LEDs verdes funcionaba, pero no estaban quemadas. Finalmente nos dimos cuenta que era debido a que las resistencias que estábamos usando eran muy altas, y al cambiarlas por unas de 100Ohm el circuito funcionó correctamente.
 
-Además, diseñamos distintas piezas en Fusion360 que se utilizarán para armar la estructura final del semáforo; después se optimizo la impresión mediante el uso del programa Cura para empezar el proceso de impresión 3D.
+Además, diseñamos distintas piezas en Fusion360 que se utilizarán para armar la estructura final del semáforo; después se optimizo la impresión mediante el uso del programa Cura para empezar el proceso de impresión 3D. A continuación las piezas diseñadas:
+[Pieza 1](https://github.com/LexKubik/Proyecto-Duckietown-Equipo7/blob/main/esquina%20para%20semaforo%20DT%20v4.stl)
  
 
 También creamos un clone de este repositorio para poder subir los programas del Duckiebot a github directamente desde el computador.
