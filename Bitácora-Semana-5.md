@@ -1,0 +1,5 @@
+En la Semana 5 del proyecto "Semáforos para Duckitown", hicimos las pruebas de detección de color para mejorar la detención automática. Uno de los problemas es que la detección no es 100% consistente, dejando de detectar por unos segundos la luz roja a pesar de que esté encendida, y entonces el Duckiebot no se mantine frenado por todo el tiempo que debería. Para intentar solucionar esto, queremos implementar un contador, para que el Duckiebot se mantenga frenada si solo deja de detectar la luz por un par de segundos [[código]](https://github.com/LexKubik/Proyecto-Duckietown-Equipo7/blob/main/src/proyecto1.py). Aún no está completamente implementado en el código.
+
+Además, terminamos de imprimir las piezas 3D y de contruir el soporte del semáforo.
+
+Por otro lado, presentamos nuestro pitch en la sesión de retroalimentación.
